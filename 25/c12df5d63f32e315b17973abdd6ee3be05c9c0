@@ -1,0 +1,16 @@
+Cargo.lock
+  h_9df9c32c3f321d 3,736,738,1004,1006,1353
+Cargo.toml
+  h_9df9c32c3f321d 17,41
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "25c12df5d63f32e315b17973abdd6ee3be05c9c0",
+  "prompts": {},
+  "humans": {
+    "h_9df9c32c3f321d": {
+      "author": "Rui Chen <rui@chenrui.dev>"
+    }
+  }
+}
